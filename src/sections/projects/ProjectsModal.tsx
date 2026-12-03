@@ -53,7 +53,12 @@ export default function ProjectsModal({ item, onClose }: ProjectsModalProps) {
                         >
                             {item.title}
                         </h3>
-                        <ProjectsTypeBadge type={item.type} />
+                        <div className="projects-sec_modal-meta">
+                            <ProjectsTypeBadge type={item.type} />
+                            <span className="projects-sec_modal-participation">
+                                참여도 {item.participation}%
+                            </span>
+                        </div>
                     </div>
                     <button
                         type="button"

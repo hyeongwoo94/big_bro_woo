@@ -17,6 +17,8 @@ export interface ProjectItem {
     orbit: "inner" | "outer";
     /** inner=실무, outer=토이 (궤도와 함께 UI 뱃지에 사용) */
     type: ProjectType;
+    /** 작업 참여도 (0–100). 모달에서 "참여도 N%"로 표시 */
+    participation: number;
     challenge: string;
     solution: string;
     result: string;
@@ -36,6 +38,7 @@ export const INNER_ORBIT_DATA: ProjectItem[] = [
         url: "http://seoulmizhealthcare.com/",
         orbit: "inner",
         type: "work",
+        participation: 100,
         challenge:
             "관리자 페이지와 연동되는 화면을 처음 제작하는 프로젝트였습니다.\n의료진마다 다른 약력 길이와 데이터 양에도 화면이 자연스럽게 표시되어야 했습니다.\n또한 검진 설문은 답변에 따라 다음 질문이 달라지는 구조라 다양한 예외 상황까지 고려해야 했습니다.",
         solution:
@@ -49,6 +52,7 @@ export const INNER_ORBIT_DATA: ProjectItem[] = [
         url: "https://bweye.co.kr/",
         orbit: "inner",
         type: "work",
+        participation: 100,
         challenge: "9층 건물을 클릭하면 층이 열리는 인터랙션 구현",
         solution:
             "GSAP와 ChatGPT, 공식 문서를 참고하며 Timeline과 Transform을 활용해 구현",
@@ -61,6 +65,7 @@ export const INNER_ORBIT_DATA: ProjectItem[] = [
         url: "https://theboneye.com/",
         orbit: "inner",
         type: "work",
+        participation: 100,
         challenge:
             "20페이지 가량의 상세페이지를 촉박한 마감 일정 안에 제작해야 함",
         solution:
@@ -74,6 +79,7 @@ export const INNER_ORBIT_DATA: ProjectItem[] = [
         url: "https://lasikmasan.mycafe24.com/",
         orbit: "inner",
         type: "work",
+        participation: 80,
         challenge:
             "프로젝트 일정은 촉박했지만 모바일 디자인 시안이 제공되지 않았고,일부 디자인 가이드도 부족한 상태였습니다.",
         solution:
@@ -91,6 +97,7 @@ export const OUTER_ORBIT_DATA: ProjectItem[] = [
         url: "https://toy-dashboard-big-bro-woo.vercel.app/",
         orbit: "outer",
         type: "toy",
+        participation: 100,
         challenge:
             "AI를 활용해 실제 서비스 수준의 프로젝트를 완성하는 것이 목표였습니다.\n기존에는 화면 구현 중심이었지만, 로그인과 게시글 관리 기능까지 직접 구현해 보고자 했습니다.",
         solution:
