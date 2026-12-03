@@ -12,7 +12,7 @@ export interface ProfileGalleryItem {
 }
 
 /** 가운데 프로필 + 갤러리 모달에 사용하는 대표 이미지 */
-export const PROFILE_IMAGE = profileImage("이력서사진.jpg");
+export const PROFILE_IMAGE = profileImage("이력서사진2.jpg");
 
 /**
  * 클릭 시 슬라이드로 보여줄 이미지 목록.
